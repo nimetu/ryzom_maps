@@ -4069,6 +4069,21 @@
                 "es": "Enclave Kami",
                 "ru": "Анклав Ками"
             }
+        },
+        "ranger_camp_stable_1": {
+            "pos": [
+                10349,
+                -11731
+            ],
+            "regionforce": 0,
+            "lmtype": 3,
+            "text": {
+                "en": "Ranger Camp Stable",
+                "fr": "Étable du camp ranger",
+                "de": "Stall vom Ranger-Lager",
+                "es": "Establo de Campamento Ranger",
+                "ru": "Лагерь Рейнджеров Стойло"
+            }
         }
     },
     "nexus": {
@@ -7410,7 +7425,7 @@
                 "en": "Elusive Forest",
                 "fr": "Forêt Insaisissable",
                 "de": "Unergründlicher Wald",
-                "es": "Bosque Pasajero",
+                "es": "Bosque Elusivo",
                 "ru": "Эфемерный лес"
             }
         },
