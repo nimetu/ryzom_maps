@@ -1,1 +1,1 @@
-<script src="map-leaflet.js" integrity="sha384-6ABLldCo9bH7hjXKuOCiyl1DoWOm5PBA4/OPcLDiisUPMuD7hCbTmK8hjtVGrHxc" crossorigin="anonymous"></script>
+<script src="map-leaflet.js" integrity="sha384-cWGvsxi4VT6hJXJ7HW8OSXeLvFU9LXKCuGwnMjfAtG03QtqVmNeHEMJYGkKOH+tA" crossorigin="anonymous"></script>

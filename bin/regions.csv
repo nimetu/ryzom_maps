@@ -21,3 +21,5 @@ scale: 0.5
 7910  100  1600 1040 cont_newbieland
 # real kitiniere size is 1280x1280 meters, but world ends up 2.84x bigger
 7636 1784  1822 1822 cont_kitiniere
+# real matis_island_2 size is 960x1280
+7270 4249   384  512 place_matis_island_2
